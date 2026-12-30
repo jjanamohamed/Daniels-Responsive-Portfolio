@@ -35,4 +35,5 @@ A responsive personal portfolio website built to showcase a developer's profile,
 
 ## Author
 Jana Mohamed Abdelhafeez
+
 Developed as a front-end web development project.
